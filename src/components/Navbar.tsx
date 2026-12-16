@@ -24,6 +24,7 @@ const Navbar = () => {
     { text: 'Enfoque', href: '/#diferencial' },
     { text: 'Precios', href: '/#prices' },
     { text: 'Artículos', href: '/#articulos' },
+    { text: 'Práctica gratuita RIA', href: '/ria.html' },
     { text: 'Recursos', href: '/#recursos' },
     { text: 'Medios de Pago', href: '/#payment-methods' }
   ]
