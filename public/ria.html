@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Una práctica gratuita de cinco minutos para retomar un hábito en una semana real. Por el Lic. Pablo Enzenhofer.">
+<meta name="referrer" content="no-referrer">
+<title>Volver sin esperar al lunes · RIA</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f5ed;color:#14383e;font:17px/1.55 system-ui,sans-serif}main,header,footer{width:min(740px,91%);margin:auto}header{display:flex;justify-content:space-between;align-items:center;padding:24px 0;border-bottom:1px solid #c6d6cf}a{color:#155c61;text-underline-offset:4px}header a{font-weight:600;text-decoration:none;font-size:14px}header strong{font:bold 31px Georgia;letter-spacing:-2px}.tag{color:#955133;text-transform:uppercase;font-size:12px;font-weight:750;letter-spacing:1.7px}h1,h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.06;text-wrap:balance;margin:14px 0 20px}h1{font-size:clamp(41px,8vw,74px);letter-spacing:-.045em}h2{font-size:clamp(29px,5vw,39px);letter-spacing:-.035em}h3{font-size:27px}p{margin:10px 0 20px}.intro{padding:30px 0 10px}.intro p{font-size:19px;max-width:640px}.box{background:#fffefa;border:1px solid #cfdbd6;padding:clamp(19px,4.5vw,36px);border-radius:22px;margin:18px 0}.example{background:#e4efe9;border-radius:14px;padding:16px 18px;margin-bottom:22px}label{display:block;font-weight:650;margin:16px 0 7px}input,textarea{font:inherit;display:block;width:100%;padding:13px 14px;border-radius:10px;border:1px solid #7b988e;color:#14383e;background:white;resize:vertical}*:focus-visible{outline:3px solid #bf641e;outline-offset:4px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 5px}button,.btn{font:600 16px system-ui;display:inline-block;padding:13px 22px;border-radius:40px;color:white;background:#105e60;border:1px solid #105e60;text-decoration:none;cursor:pointer}.light{color:#175e61;background:transparent}.fine,footer{font-size:14px;color:#436366}#card{background:#143c41;color:#fffdf6;overflow-wrap:anywhere}#card .tag{color:#f5bd95}#card button{background:#f2cca7;color:#17383b}#summary{font:25px/1.44 Georgia;white-space:pre-line}#next{padding:12px 4px 18px}footer{padding:22px 0 35px;border-top:1px solid #c6d6cf}footer a{display:inline-block;margin-top:5px}hr{border:0;border-top:1px solid #d6dfd8;margin:25px 0}
+@media print{header,.intro,form,#next,.fine,.actions,footer a{display:none}#card{background:white;color:#162e30;border:0;padding:0}#card .tag{color:#15363b}body{background:white}footer{margin-top:28px}}
+</style>
+</head>
+<body>
+<header><strong>RIA</strong><a href="https://www.psiconutriciononline.com/">Psicología de la Obesidad ↗</a></header>
+<main>
+<section class="intro"><span class="tag">Práctica gratuita · 5 minutos</span>
+<h1>Volver sin esperar al lunes</h1>
+<p>Es miércoles. Se te hizo tarde y quedó para mañana eso que ibas a hacer hoy. ¿Qué versión de tu plan todavía entra en el día?</p>
+<p>Elegí algo cotidiano que quieras retomar. Acá vamos a usar el ejemplo de sentarse a comer con un poco más de calma.</p>
+</section>
+<div class="fine">Escribí solo para vos, sin datos personales. Esta práctica funciona en tu navegador. La página no envía tus respuestas ni las guarda al salir. Si compartís el dispositivo, borrá tu texto al terminar.</div>
+<form id="practice" autocomplete="off">
+<section class="box"><span class="tag">01 · Registrá</span><h2>Elegí un momento concreto</h2>
+<div class="example">“Se alargó la última reunión. Cuando fui a la cocina, la mesa estaba llena de papeles y terminé comiendo de pie.”</div>
+<label for="scene">¿Qué pasó justo antes de que cambiara el plan?</label>
+<textarea rows="2" maxlength="200" id="scene" placeholder="Se me hizo tarde y…" required></textarea></section>
+<section class="box"><span class="tag">02 · Intencioná</span><h2>Elegí qué te importa cuidar</h2>
+<div class="example">“Me gustaría hacer una pausa entre el trabajo y la cena. Disfruto más ese rato cuando me puedo sentar.”</div>
+<label for="goal">¿Qué querés hacer posible?</label><input id="goal" maxlength="120" placeholder="Quiero darme un rato para…" required></section>
+<section class="box"><span class="tag">03 · Accioná</span><h2>Armá tu próximo paso</h2>
+<div class="example">“Cuando cierre la compu, voy a despejar un lugar en la mesa. Si llego con poco tiempo, voy a mover los papeles a una silla.”</div>
+<label for="when">¿En qué momento lo vas a intentar?</label><input id="when" maxlength="90" required placeholder="Cuando cierre la compu">
+<label for="step">¿Qué vas a hacer?</label><input id="step" maxlength="130" required placeholder="Voy a despejar mi lugar en la mesa">
+<label for="small">¿Qué sería posible en un día complicado?</label><input id="small" maxlength="130" required placeholder="Mover los papeles a una silla">
+<div class="actions"><button type="submit">Armar mi tarjeta</button><button type="reset" class="light">Borrar lo que escribí</button></div>
+</section></form>
+<noscript>Para armar la tarjeta activá JavaScript o completá las tres frases en un papel.</noscript>
+<section id="card" class="box" tabindex="-1" hidden><span class="tag">RIA · Mi tarjeta para volver</span>
+<h2>La próxima vez</h2><p id="summary"></p>
+<p>Después de probarlo, fijate qué ayudó y qué harías distinto. Si hoy no se pudo, podés elegir otra oportunidad.</p>
+<div class="actions"><button type="button" id="print">Imprimir o guardar en PDF</button></div>
+</section>
+<section id="next"><h3>¿Preferís trabajarlo en consulta?</h3><p>Podés ver los horarios del Lic. Pablo Enzenhofer. La práctica es gratuita y podés usarla todas las veces que quieras.</p>
+<a class="btn light" href="https://calendar.app.google/f1akdigzx4sh5ZYB8" rel="noreferrer noopener" target="_blank">Ver agenda</a></section>
+</main>
+<footer>Lic. Pablo Enzenhofer · Psicólogo UBA<br>Material educativo para personas adultas. Si escribir te incomoda, podés frenar y consultar a un profesional. Esta actividad no reemplaza una evaluación ni una terapia.<br><a href="https://www.psiconutriciononline.com/politica-de-privacidad">Privacidad</a></footer>
+<script>
+const el=id=>document.getElementById(id);
+const form=el('practice'), card=el('card'), summary=el('summary');
+function clearCard(){summary.textContent='';card.hidden=true}
+form.addEventListener('submit',e=>{
+ e.preventDefault();
+ const fields=['scene','goal','when','step','small'].map(el);
+ const empty=fields.find(f=>!f.value.trim());
+ if(empty){empty.focus();return}
+ const [scene,goal,when,step,small]=fields.map(f=>f.value.trim());
+ summary.textContent='Lo que pasó\n'+scene+'\n\nLo que quiero cuidar\n'+goal+'\n\nMi oportunidad\n'+when+'\n\nMi próximo paso\n'+step+'\n\nEn un día difícil\n'+small;
+ card.hidden=false;card.focus();card.scrollIntoView({block:'start'})
+});
+form.addEventListener('reset',clearCard);form.addEventListener('input',clearCard);
+el('print').addEventListener('click',()=>window.print());
+window.addEventListener('pagehide',()=>form.reset());
+</script></body></html>
