@@ -1,4 +1,4 @@
-import { FaHeadphones } from 'react-icons/fa'
+import { FaHeadphones, FaPen } from 'react-icons/fa'
 import ReactGA from 'react-ga4'
 
 const Resources = () => {
@@ -7,6 +7,13 @@ const Resources = () => {
   const BASE_URL = isGitHubPages ? '/psicologiadelaobesidad' : '';
   
   const resources = [
+    {
+      title: "RIA · Volver sin esperar al lunes",
+      description: "En cinco minutos, armá tu tarjeta con un paso posible para retomar un hábito. Sin registro.",
+      icon: <FaPen />,
+      downloadUrl: `${BASE_URL}/ria.html`,
+      buttonText: "Hacer la práctica gratuita"
+    },
     {
       title: "Guía de Mindful Eating",
       description: "Aprende técnicas de alimentación consciente para mejorar tu relación con la comida",
