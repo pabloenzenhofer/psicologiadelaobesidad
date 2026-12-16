@@ -2,7 +2,7 @@ import { IoLogoWhatsapp } from 'react-icons/io5'
 import ReactGA from 'react-ga4'
 
 const WhatsAppButton = () => {
-  const phoneNumber = "541166808612";
+  const phoneNumber = "541151109632";
   const whatsappUrl = `https://wa.me/${phoneNumber}`;
 
   const handleClick = () => {
