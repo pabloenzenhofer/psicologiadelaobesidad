@@ -86,7 +86,7 @@ const Hero = () => {
   }, []);
 
   const handleScheduleClick = () => {
-    window.open('https://calendly.com/psicologiadelaobesidad/agendarsesion?month=2024-12', '_blank')
+    window.open('https://calendar.app.google/f1akdigzx4sh5ZYB8', '_blank')
   }
 
   const scrollToServices = (e: React.MouseEvent<HTMLButtonElement>) => {
@@ -148,8 +148,8 @@ const Hero = () => {
     },
     {
       id: 'recursos',
-      title: 'Recursos',
-      description: 'Accedé a recursos descargables y herramientas útiles',
+      title: 'Recursos y RIA',
+      description: 'Probá la práctica gratuita de cinco minutos para retomar un hábito',
       icon: '📁',
       action: () => scrollToSection('recursos')
     },
