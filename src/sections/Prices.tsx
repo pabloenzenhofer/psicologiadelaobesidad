@@ -1,14 +1,14 @@
 const Prices = () => {
   const handleScheduleClick = () => {
     window.open(
-      'https://calendly.com/psicologiadelaobesidad/agendarsesion',
+      'https://calendar.app.google/f1akdigzx4sh5ZYB8',
       '_blank',
       'noopener,noreferrer'
     )
   }
 
   const countryPrices = [
-    { flag: '🇦🇷', country: 'Argentina', value: '$45.000', detail: 'ARS' },
+    { flag: '🇦🇷', country: 'Argentina', value: '$50.000', detail: 'ARS' },
     { flag: '🇨🇱', country: 'Chile', value: '$31.500', detail: 'CLP' },
     { flag: '🇺🇾', country: 'Uruguay', value: '$1.400', detail: 'UYU' },
     { flag: '🇵🇪', country: 'Perú', value: 'S/120', detail: 'PEN' },
